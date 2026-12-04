@@ -9,7 +9,7 @@ This data jobs salary dashboard was created to help job seekers investigate sala
 
 ## Salary Analysis  
 As a job seeker I analyzed what skills top employers request and how to land more pay.  
-[Checkout_my_work_here](Project_2-Dashboard)
+[Checkout_my_work_here](Project_2-Analysis)
 
 ![Project_Analysis_Chart1](https://github.com/emilisharpinska/Excel_Projects/blob/e0996692d208ca10e0c8cbe6d3c5e90f6a82259c/Images/2_Project_Analysis_Chart1.png)  
 
